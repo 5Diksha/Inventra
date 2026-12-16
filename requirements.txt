@@ -1,0 +1,19 @@
+# INVENTRA — Streamlit Community Cloud & Full-Stack Python Dependencies
+streamlit>=1.38.0
+plotly>=5.22.0
+fastapi>=0.115.0
+sqlalchemy>=2.0.35
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+email-validator>=2.2.0
+pyjwt>=2.9.0
+argon2-cffi>=23.1.0
+python-dotenv>=1.0.1
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+xgboost>=2.1.0
+torch>=2.3.0
+fpdf2>=2.8.0
+psycopg2-binary>=2.9.9

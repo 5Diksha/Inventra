@@ -1,0 +1,25 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local databases & runtime logs
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets & environment files
+.env
+.env.local
+backend/.env
+.streamlit/secrets.toml
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
