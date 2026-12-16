@@ -33,11 +33,13 @@ def _sign_in_user(db, email: str, password: str) -> None:
 
 
 def render_auth_screen(db) -> None:
+    st.markdown(
+        "<h1 style='text-align:center;margin-top:-1.5rem;margin-bottom:1.1rem;font-weight:800;'>Welcome to Inventra</h1>",
+        unsafe_allow_html=True,
+    )
     _, center_col, _ = st.columns([0.15, 1.7, 0.15])
 
     with center_col:
-        st.markdown("<h1 style='margin-bottom:0.6rem;font-weight:800;'>INVENTRA</h1>", unsafe_allow_html=True)
-
         tab_login, tab_reg = st.tabs(["Sign In", "Create Shopkeeper Account"])
 
         with tab_login:

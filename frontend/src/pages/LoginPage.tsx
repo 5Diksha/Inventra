@@ -40,7 +40,7 @@ export function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col justify-center items-center p-4 relative">
+    <div className="min-h-screen flex flex-col justify-start items-center pt-12 pb-8 px-4 relative">
       <AnimatedBackground />
 
       <div className="fixed top-4 right-4 z-20 flex flex-wrap items-center justify-end gap-2">
@@ -70,6 +70,10 @@ export function LoginPage() {
         </button>
       </div>
 
+      <h1 className="text-3xl sm:text-4xl font-display font-extrabold tracking-tight text-ink text-center mb-8 z-10">
+        Welcome to Inventra
+      </h1>
+
       <motion.div
         initial={{ opacity: 0, y: 18, scale: 0.98 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -82,9 +86,9 @@ export function LoginPage() {
           style={{ background: 'linear-gradient(145deg, var(--glass-surface), var(--glass-elevated))' }}
         >
           <div>
-            <h1 className="text-3xl sm:text-4xl font-display font-extrabold tracking-tight text-ink leading-tight">
+            <h2 className="text-2xl font-display font-bold text-ink tracking-tight leading-tight">
               INVENTRA
-            </h1>
+            </h2>
           </div>
 
           <div className="mt-8 space-y-3">
